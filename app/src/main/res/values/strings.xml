@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FI-Shield</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_dns">DNS List</string>
+    <string name="nav_logs">Live Logs</string>
+    <string name="nav_rules">Filters</string>
+    <string name="vpn_notification_channel_name">DNS Protection Status</string>
+    <string name="vpn_notification_channel_desc">Displays active DNS blocker and real-time blocked request count</string>
+    <string name="vpn_notification_title_active">FI-Shield Protection Active</string>
+    <string name="vpn_notification_title_paused">FI-Shield VPN Connected (Filtering Paused)</string>
+    <string name="vpn_action_pause">Pause Filtering</string>
+    <string name="vpn_action_resume">Resume Filtering</string>
+    <string name="vpn_action_disconnect">Disconnect</string>
+    <string name="shield_status_protected">Shield Active</string>
+    <string name="shield_status_bypassed">Filtering Paused</string>
+    <string name="shield_status_disconnected">Protection Off</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_test_latency">Measure DNS provider latencies</string>
+    <string name="cd_add_custom_dns">Add custom DNS blocker</string>
+    <string name="cd_add_custom_rule">Add custom domain rule</string>
+    <string name="cd_sync_lists">Sync open-source filter lists</string>
+</resources>

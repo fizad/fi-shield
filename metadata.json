@@ -1,0 +1,6 @@
+{
+  "name": "FI-Shield",
+  "description": "Network-wide DNS ad & tracker blocker with real-time telemetry, bandwidth savings, and free DNS blocker directory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
