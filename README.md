@@ -6,6 +6,14 @@
 
 ---
 
+## Requirements
+
+- **Minimum Android Version**: Android 7.0 (Nougat, API level 24)
+- **Target Android Version**: Android 16 (API level 36)
+- **Root Access**: Not required (uses Android's built-in `VpnService`)
+
+---
+
 ## Key Features
 
 - **Network-Wide DNS Filtering (`VpnService`)**: Creates a lightweight local DNS-only VPN tunnel (`10.111.222.1/30` & `fd00:1111:2222::1/126`) so all device DNS queries are inspected locally at full network speed while normal app traffic routes directly over Wi-Fi/cellular.
